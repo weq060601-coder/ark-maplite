@@ -1,0 +1,10 @@
+* -text
+*.cs diff
+*.ps1 diff
+*.md diff
+*.txt diff
+*.wasm binary
+*.zip binary
+*.pak binary
+assets/head* binary
+assets/index* binary

@@ -1,0 +1,15 @@
+/dist/
+/.build/
+/check-*/
+/Verify.exe
+/preview.png
+/MapLite-v*-Windows-x64.zip
+*.pdb
+*.uasset
+*.ubulk
+*.ucas
+*.utoc
+*.ark
+*.arkprofile
+*.arktribe
+*.ini
